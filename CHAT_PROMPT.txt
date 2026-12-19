@@ -1,0 +1,15 @@
+=== نسخ ولصق لأي شات ذكاء اصطناعي (Gemini / ChatGPT / Claude) ===
+
+عندما أرسل لك رابط إنستغرام عام (Reel، منشور، أو حساب @username):
+1. إذا كان لديك طرفية محلية وبايثون (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - شغّل: python3 scripts/instagram_tool.py --url "<URL>" --json
+   - وللـ Reels: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./instagram_analysis --json
+   - افحص storyboard.jpg والإطارات والنص الصوتي، ثم اعرض ملخص المحتوى والإحصائيات والحساب.
+2. إذا كنت في شات سحابي بدون طرفية:
+   - استخدم أداة البحث في الويب/جوجل للبحث عن الرابط و@username وكل المعلومات العامة المتاحة، مع توضيح ما يحتاج تشغيلاً محلياً.
+
+=== Copy-Paste Prompt for Any AI Chat (English) ===
+
+Whenever I send a public Instagram URL (Reel, post, or profile @username):
+1. With local shell/Python: run instagram_tool.py and video_vision.py, inspect storyboard.jpg and transcript, and summarize the Reel, stats, and creator profile.
+2. Without terminal access: use built-in web search to gather public details and note what requires local execution.
